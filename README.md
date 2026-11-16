@@ -48,11 +48,11 @@
   - 📚 *Exploring Cybersecurity* *(Planned)*
   - 📚 *Network Scanning with Zenmap* *(Planned)*
 - **Fortinet Training Institute:**
-  - 📚 *NSE 1*
-  - 📚 *NSE 2*
-  - 📚 *NSE 3*
+  - 📚 *NSE 1* *(Started)*
+  - 📚 *NSE 2* *(Planned)*
+  - 📚 *NSE 3* *(Planned)*
 - **Python Institute:**
-  - 📚 *Python Essentials 1*
-  - 📚 *Python Essentials 2*
+  - 📚 *Python Essentials 1* *(Started)*
+  - 📚 *Python Essentials 2* *(Planned)*
 
 ---
