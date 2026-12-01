@@ -13,7 +13,7 @@
   - Analyzing Windows Event Logs, Apache Web Server logs, and network packet traces (`.pcap`).
   - Documenting step-by-step incident containment, triage, and threat identification.
   - Hands-on walk-throughs covering SOC Level 1 fundamentals, threat analysis, and network security rooms.
-  - **([SOC-Journey-Writeups](https://github.com/nishamahrun41-wq/SOC-Journey-Writeups))**
+  - **[SOC-Journey-Writeups](https://github.com/nishamahrun41-wq/SOC-Journey-Writeups)**
  
 
 ---
