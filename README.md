@@ -12,8 +12,9 @@
 - **SOC Investigation & Incident Reports** *(In Progress)*
   - Analyzing Windows Event Logs, Apache Web Server logs, and network packet traces (`.pcap`).
   - Documenting step-by-step incident containment, triage, and threat identification.
-- **[TryHackMe Write-ups](https://github.com/nishamahrun41-wq/SOC-Journey-Writeups)**
   - Hands-on walk-throughs covering SOC Level 1 fundamentals, threat analysis, and network security rooms.
+  - **([https://github.com/nishamahrun41-wq/SOC-Journey-Writeups](https://github.com/nishamahrun41-wq/SOC-Journey-Writeups))**
+ 
 
 ---
 
@@ -34,23 +35,16 @@
 | **Networking & Analysis** | Cisco Packet Tracer, Wireshark, Nmap/Zenmap, TCP/IP, DNS, HTTP/HTTPS |
 | **Defensive Tools** | Splunk (Intro), Microsoft Sentinel (KQL Sandbox), Fortinet FortiGate Basics |
 | **Scripting & Languages** | Python, Bash |
-| **Platforms & Labs** | Cisco NetAcad, IBM SkillsBuild, TryHackMe, LabEx, OverTheWire |
+| **Platforms & Labs** | Cisco NetAcad, Letsdefend, HackTheBox TryHackMe, LabEx, OverTheWire |
 
 ---
 
 ## 📜 Certifications & Training
 
-- **Cisco Networking Academy:**
+- **Cisco Networking Academy: Cisco Junior Cybersecurity Analyst Path**
   - 🎓 *Introduction to Packet Tracer* *(Earned)*
   - 📚 *Introduction to Cybersecurity* *(Earned)*
   - 📚 *Endpoint Security* & *Network Defense* *(Upcoming)*
-- **IBM SkillsBuild:**
-  - 📚 *Exploring Cybersecurity* *(Planned)*
-  - 📚 *Network Scanning with Zenmap* *(Planned)*
-- **Fortinet Training Institute:**
-  - 📚 *NSE 1* *(Started)*
-  - 📚 *NSE 2* *(Planned)*
-  - 📚 *NSE 3* *(Planned)*
 - **Python Institute:**
   - 📚 *Python Essentials 1* *(Started)*
   - 📚 *Python Essentials 2* *(Planned)*
